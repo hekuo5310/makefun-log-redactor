@@ -5,6 +5,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
+// Patterns are the brief's own, applied globally in order.
 const KEY = /(sk|pk|mfk)_[A-Za-z0-9_-]{12,}/g;
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
 const CARD = /\b(?:\d{4}[- ]?){3}\d{4}\b/g;
